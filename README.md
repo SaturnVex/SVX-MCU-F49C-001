@@ -64,10 +64,6 @@ This Dev Kit is not limited to motor control: it can be reconfigured for other a
 
 You can alternatively use **Code → Download ZIP** in GitHub to download the repository.
 
-## Where to Buy
-
-For availability, pricing and purchase inquiries, contact **[support@saturnvex.com](mailto:support@saturnvex.com)**.
-
 ## Notes
 
 - The PDFs describe specific test setups and expected results, not a blanket certification claim.
@@ -76,4 +72,4 @@ For availability, pricing and purchase inquiries, contact **[support@saturnvex.c
 - Check the CAN termination (JP4) before connecting the board to an existing bus.
 
 ---
-© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com) · support@saturnvex.com
+© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com)
